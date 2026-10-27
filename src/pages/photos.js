@@ -5,6 +5,16 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './photos.module.css';
 
 const PHOTOS = [
+  { file: 'smolo.png',       alt: 'Smoloskyp: Lesyk Panasyuk, Yulia Stakhivska and Mykola Leonovytch' },
+  { file: 'welder-2.png',    alt: 'The Windmill Keeper' },
+  { file: 'deres.png',       alt: 'Lyubko Deresh. Passing Through' },
+  { file: 'stus-1.png',      alt: 'Dmytro Stus. The Pipe' },
+  { file: 'stus-2.png',      alt: 'Dmytro Stus. Smoke' },
+  { file: 'dragonfly.png',   alt: 'Red Dragonfly at Rest' },
+  { file: 'kovasz-9.png',    alt: 'Kovász. Late Set at Jedermann' },
+  { file: 'kovasz-10.png',   alt: 'Kovász. Saxophone and Double Bass' },
+  { file: 'mohammed-3.png',  alt: 'Mohammed. Between Sets' },
+  { file: 'allan-3.png',     alt: 'Allan. The Quiet Corner' },
   { file: 'irvanets-2006-1.jpg',      alt: 'Poet Olexandr Irvanets in 2006' },
   { file: 'irvanets-2006-2.jpg',      alt: 'Poet Olexandr Irvanets in 2006' },
   { file: 'budapest-philosopher.jpg', alt: 'Budapest philosopher' },
