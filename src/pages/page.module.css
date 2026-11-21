@@ -191,3 +191,74 @@
     max-width: 300px;
   }
 }
+
+/* ── Download card (book PDFs) ── */
+.downloadCard {
+  clear: both;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 2.5rem 0 1rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-left: 4px solid #ff8c00;
+  border-radius: 10px;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.downloadIcon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff8c00;
+  background: rgba(255, 140, 0, 0.12);
+}
+
+.downloadText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+
+.downloadText strong {
+  font-size: 1.05rem;
+  color: var(--ifm-heading-color);
+}
+
+.downloadText span {
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.downloadButton {
+  flex-shrink: 0;
+  padding: 0.7rem 1.6rem;
+  border-radius: 30px;
+  background: #ff8c00;
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.downloadButton:hover {
+  background: #e67e00;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(255, 140, 0, 0.35);
+}
+
+@media (max-width: 600px) {
+  .downloadCard {
+    flex-direction: column;
+    text-align: center;
+  }
+  .downloadButton {
+    width: 100%;
+    text-align: center;
+  }
+}

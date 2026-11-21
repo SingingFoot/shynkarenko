@@ -36,15 +36,21 @@ const BOOKS = [
     image: '/img/books/bandera.jpg',
     description: 'A satirical exploration of historical memory and propaganda.',
   },
+  {
+    title: 'Smachnoho! (Bon Appétit!)',
+    slug: 'smachnogo',
+    image: '/img/books/smachnogo.jpg',
+    description: 'A darkly comic novel about cannibalism, office life and African folk tales — free PDF in Ukrainian.',
+  },
 ];
 
 export default function Books() {
   return (
     <Layout
       title="Books by Oleh Shynkarenko"
-      description="Books by Oleh Shynkarenko (Олег Шинкаренко) — Ukrainian novelist. Novels include Kaharlyk (satirical dystopia, translated to English), The First Ukrainian Robots, Cherep, Bandera Distortion, and How to Disappear Completely. Ukrainian literature, science fiction, satire.">
+      description="Books by Oleh Shynkarenko (Олег Шинкаренко) — Ukrainian novelist. Novels include Kaharlyk (satirical dystopia, translated to English), The First Ukrainian Robots, Cherep, Bandera Distortion, How to Disappear Completely and Smachnoho!. Ukrainian literature, science fiction, satire.">
       <Head>
-        <meta name="keywords" content="Kaharlyk, The First Ukrainian Robots, Cherep, Bandera Distortion, Oleh Shynkarenko books, Олег Шинкаренко книги, Ukrainian novels, українська проза, Ukrainian science fiction, Ukrainian satire, Ukraine, Україна" />
+        <meta name="keywords" content="Kaharlyk, Smachnoho, Смачного, The First Ukrainian Robots, Cherep, Bandera Distortion, Oleh Shynkarenko books, Олег Шинкаренко книги, Ukrainian novels, українська проза, Ukrainian science fiction, Ukrainian satire, Ukraine, Україна" />
         <meta property="og:title" content="Books by Oleh Shynkarenko — Ukrainian Novelist" />
       </Head>
       <main className={styles.page}>
