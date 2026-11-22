@@ -10,7 +10,13 @@ const BOOKS = [
     title: 'How to Disappear Completely',
     slug: 'yak',
     image: '/img/books/yak.jpg',
-    description: 'A collection of short fiction exploring the fragility of selfhood.',
+    description: 'Award-winning short stories about the fragility of selfhood, with drawings by Serhiy Zarudnyak — free PDF in Ukrainian.',
+  },
+  {
+    title: 'Smachnoho! (Bon Appétit!)',
+    slug: 'smachnogo',
+    image: '/img/books/smachnogo.jpg',
+    description: 'A darkly comic novel about cannibalism, office life and African folk tales — free PDF in Ukrainian.',
   },
   {
     title: 'Kaharlyk',
@@ -35,12 +41,6 @@ const BOOKS = [
     slug: 'bandera',
     image: '/img/books/bandera.jpg',
     description: 'A satirical exploration of historical memory and propaganda.',
-  },
-  {
-    title: 'Smachnoho! (Bon Appétit!)',
-    slug: 'smachnogo',
-    image: '/img/books/smachnogo.jpg',
-    description: 'A darkly comic novel about cannibalism, office life and African folk tales — free PDF in Ukrainian.',
   },
 ];
 
