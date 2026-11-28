@@ -128,6 +128,8 @@ const config = {
             items: [
               {to: '/articles', label: 'Essays', activeBaseRegex: '^/articles/?$'},
               {to: '/articles/daily-beast', label: 'The Daily Beast'},
+              {to: '/articles/iwpr', label: 'IWPR'},
+              {to: '/articles/litakcent', label: 'ЛітАкцент'},
             ],
           },
           {to: '/photos', label: 'Photos', position: 'left'},

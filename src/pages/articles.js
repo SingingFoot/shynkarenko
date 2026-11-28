@@ -63,6 +63,12 @@ export default function Articles() {
             <Link to="/articles/daily-beast" className={tabs.tab}>
               The Daily Beast <span className={tabs.count}>23</span>
             </Link>
+            <Link to="/articles/iwpr" className={tabs.tab}>
+              IWPR <span className={tabs.count}>8</span>
+            </Link>
+            <Link to="/articles/litakcent" className={tabs.tab}>
+              ЛітАкцент <span className={tabs.count}>37</span>
+            </Link>
           </nav>
 
           <div className={styles.list}>
