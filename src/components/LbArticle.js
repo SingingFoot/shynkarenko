@@ -79,7 +79,17 @@ export default function LbArticle({id}) {
               <time dateTime={a.date}>{a.dateLabel}</time>
             </div>
 
-            {isBlog ? (
+            {isBlog && a.body ? (
+              <>
+                {a.lead && <img src={lead} alt="" className={styles.blogPhoto} />}
+                <p className={styles.lead}>{a.teaser}</p>
+                <div className={styles.body} dangerouslySetInnerHTML={{__html: a.body}} />
+                <div className={styles.recoveredNote}>
+                  Сторінку оригіналу LB.ua видалив. Текст відновлено з авторського архіву — з листа, надісланого
+                  до редакції блогів LB.ua, тож він може незначно відрізнятися від опублікованої версії.
+                </div>
+              </>
+            ) : isBlog ? (
               <>
                 {a.lead && <img src={lead} alt="" className={styles.blogPhoto} />}
                 <p className={styles.teaser}>{a.teaser}</p>

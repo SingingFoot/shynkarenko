@@ -15,7 +15,10 @@ function Item({a, wide}) {
       <div>
         <div className={styles.itemTitle}>{a.title}</div>
         <div className={styles.itemTeaser}>{a.teaser}</div>
-        <span className={styles.itemDate}>{a.dateLabel}</span>
+        <span className={styles.itemDate}>
+          {a.dateLabel}
+          {a.kind === 'blog' && !a.body && <span className={styles.restoredTag} style={{background: '#9aa'}}>анонс</span>}
+        </span>
       </div>
     </Link>
   );
@@ -55,7 +58,7 @@ export default function LbIndex() {
 
           <h2 className={styles.divider}>Блог</h2>
           <p className={styles.dividerMeta}>
-            {blog.length} дописів, 2016–2019 · LB.ua більше не зберігає повні тексти, тут — анонси ·{' '}
+            {blog.length} дописів, 2016–2019 · LB.ua видалив тексти блогу; {blog.filter((b) => b.body).length} відновлено з авторського архіву, решта — анонси ·{' '}
             <a href={LB_BLOG_URL} target="_blank" rel="noopener noreferrer">блог на LB.ua</a>
           </p>
           {blog.map((a) => {
