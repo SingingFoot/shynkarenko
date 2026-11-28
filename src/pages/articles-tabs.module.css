@@ -1,0 +1,29 @@
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 0 0 2rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+}
+.tab {
+  padding: 0.55rem 1rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-700);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+.tab:hover { text-decoration: none; color: var(--ifm-color-primary); }
+.active {
+  color: var(--ifm-color-primary);
+  border-bottom-color: var(--ifm-color-primary);
+}
+.count {
+  display: inline-block;
+  font-size: 0.75rem;
+  background: #ea0606;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0 0.45rem;
+  margin-left: 0.3rem;
+  vertical-align: middle;
+}

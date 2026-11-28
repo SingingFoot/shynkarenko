@@ -4,6 +4,7 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from './books.module.css'; // same card design as books
+import tabs from './articles-tabs.module.css';
 
 const ARTICLES = [
   {
@@ -56,6 +57,13 @@ export default function Articles() {
       <main className={styles.page}>
         <div className={styles.container}>
           <h1 className={styles.title}>Articles</h1>
+
+          <nav className={tabs.tabs} aria-label="Article collections">
+            <span className={`${tabs.tab} ${tabs.active}`}>Essays</span>
+            <Link to="/articles/daily-beast" className={tabs.tab}>
+              The Daily Beast <span className={tabs.count}>10</span>
+            </Link>
+          </nav>
 
           <div className={styles.list}>
             {ARTICLES.map((article) => (

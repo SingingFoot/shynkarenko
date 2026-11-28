@@ -120,7 +120,16 @@ const config = {
         items: [
           {to: '/about', label: 'About me', position: 'left'},
           {to: '/books', label: 'Books', position: 'left'},
-          {to: '/articles', label: 'Articles', position: 'left'},
+          {
+            type: 'dropdown',
+            label: 'Articles',
+            to: '/articles',
+            position: 'left',
+            items: [
+              {to: '/articles', label: 'Essays', activeBaseRegex: '^/articles/?$'},
+              {to: '/articles/daily-beast', label: 'The Daily Beast'},
+            ],
+          },
           {to: '/photos', label: 'Photos', position: 'left'},
           {to: '/videos', label: 'Videos', position: 'left'},
           {to: '/music', label: 'Music', position: 'left'},
