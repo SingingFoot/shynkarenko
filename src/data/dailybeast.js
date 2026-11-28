@@ -243,6 +243,324 @@ const DAILY_BEAST_ARTICLES = [
       "Crimea",
       "Crisis In Ukraine"
     ]
+  },
+  {
+    "id": "ukraines-missing-oligarch",
+    "cardTitle": "Ukraine’s Missing Oligarch",
+    "headline": "Sergiy Kurchenko, Ukraine’s Missing Oligarch",
+    "dek": "Gas magnate Sergiy Kurchenko appeared out of nowhere two years ago with a massive buying spree of Ukraine’s assets—and stirred up allegations of ties to Yanukovych. Now he’s disappeared back into the shadows.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-03-11T09:45:00Z",
+    "published": "Mar 11, 2014 5:45AM EDT",
+    "url": "https://www.thedailybeast.com/sergiy-kurchenko-ukraines-missing-oligarch",
+    "image": "/img/articles/daily-beast/ukraines-missing-oligarch.jpg",
+    "credit": "Getty",
+    "paragraphs": [
+      "For a man who left a million-dollar mansion behind him when he fled Kiev, Ukraine’s fugitive president Viktor Yanukovych certainly liked to play the pauper. Once, when a journalist asked him where he’d received the money to build his suburban palace—his official salary was $77,000 a year—Yanukovych replied, “Listen here, you should have a long life ahead of you. Remember, God sees everything! Don’t talk nonsense.”"
+    ],
+    "keywords": [
+      "Kiev",
+      "Crisis In Ukraine"
+    ]
+  },
+  {
+    "id": "putins-crimea-propaganda",
+    "cardTitle": "Putin’s Crimea Propaganda",
+    "headline": "Putin’s Crimea Propaganda Machine",
+    "dek": "To justify its invasion of Crimea, the Kremlin and state-run media went into full fabrication mode this weekend. Here are the lies that Russia is telling its viewers back home.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-03-03T10:45:00Z",
+    "published": "Mar 03, 2014 5:45AM EST",
+    "url": "https://www.thedailybeast.com/putins-crimea-propaganda-machine",
+    "image": "/img/articles/daily-beast/putins-crimea-propaganda.jpg",
+    "credit": "AFP/Getty",
+    "paragraphs": [
+      "Russia invaded Ukraine over the weekend, justifying its incursion by claming it needed to protect Crimea’s ethnic Russian population from supposed neo-Nazi extremists.  This was pure propaganda, of course—Vladmir Putin has been keen to annex land that used to be part of Russia, as he did in Georgia in 2008, and seems to think that the Ukrainian army will and should immediately surrender to the Russian one.",
+      "Still, Putin needed a story to spin, no matter how full of holes, and thus the neo-Nazi claims. But as it turns out, Crimea’s streets are not exactly paved with extremists—a fact that has proven troublesome for Russian state TV channels looking to find token far-right bogeymen. They’ve had to resort to tricks to get the right characters for Russian audiences—making much, for instance, of Sachko Bilyi, a buffoon who visited a local parliament with his AK-47 machine gun. No one in Ukraine thinks much of Bilyi, other than that he’s a clown, but Russian TV is now claiming that squads made up of thousands of Bilyis are terrorizing Ukraine’s civilians and intimidating MPs."
+    ],
+    "keywords": [
+      "Russia",
+      "Ukraine",
+      "Crimea",
+      "Crisis In Ukraine"
+    ]
+  },
+  {
+    "id": "inside-ukraines-ultra-right",
+    "cardTitle": "Inside Ukraine’s Ultra-Right",
+    "headline": "Can Ukraine Control Its Far Right Ultranationalists?",
+    "dek": "Ultra-nationalist groups help win the struggle against Yanukovych, but now the country may struggle to put their violent, homophobic genie back in the bottle.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-03-01T05:00:00Z",
+    "published": "Mar 01, 2014 12:00AM EST",
+    "url": "https://www.thedailybeast.com/can-ukraine-control-its-far-right-ultranationalists",
+    "image": "/img/articles/daily-beast/inside-ukraines-ultra-right.jpg",
+    "credit": "Yuriy Dyachyshyn/AFP/Getty",
+    "paragraphs": [
+      "“The Right Sector was armed and will be armed till the time when it will be necessary,” said the man in camouflage in the video. As if to prove his words, he pulled anAK-47 machine gun out from under the table of a local Ukrainian parliament. “You did not give us this weapon and you will not take it away. Who wants to take away my machine gun, my pistol, my knives? Let them try! As Americans say, ‘God made every man different; Sam Colt made them equal!’ I will put aside my Kalashnikov only when order in Ukraine is restored.”"
+    ],
+    "keywords": [
+      "Ukraine",
+      "Right-wing politics",
+      "Far right",
+      "Crisis In Ukraine"
+    ]
+  },
+  {
+    "id": "where-is-yanukovych",
+    "cardTitle": "Where in the World Is Yanukovych?",
+    "headline": "Where in the World is Yanukovych?",
+    "dek": "With Ukraine’s MPs voting to send the former president to the Hague for trial, Yanukovych’s whereabouts are the question haunting Kiev, Russia and the West.  ",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-25T16:44:00Z",
+    "published": "Feb 25, 2014 11:44AM EST",
+    "url": "https://www.thedailybeast.com/where-in-the-world-is-yanukovych",
+    "image": "/img/articles/daily-beast/where-is-yanukovych.jpg",
+    "credit": "Yannis Behrakis/Reuters",
+    "paragraphs": [
+      "That is the question haunting Ukraine. After the bloodbath in Kiev, which left some 100 people dead last week, Yanukovych fled the city, leaving an interim government tenuously in charge. Yesterday, they issued an arrest warrant for the former leader—but his whereabouts remain the object of much rumor and speculation.",
+      "“Yanukovych disapeared,” the new interior minister and former opposition MP Arsen Avakov posted in his Facebook in amazingly informal manner. “All night I and the new head of the Security Service of Ukraine Valentin Nalyvaichenko were searching for President Yanukovych.” According to Avakov and other MPs, on February 21, Yanukovych and the ex-head of the president administration, Andryi Klyuyev, were seen departing by helicopter in Kharkiv, in Eastern Ukraine, to take part in a local Party of Regions meeting. It is suspected that they hoped to use the meeting to lobby for the creation of a separate Russian-backed enclave in Eastern Ukraine, in order to hide from prosecutions by the new government."
+    ],
+    "keywords": [
+      "Ukraine"
+    ]
+  },
+  {
+    "id": "scenes-of-a-revolution",
+    "cardTitle": "Scenes of a Revolution",
+    "headline": "Scenes of a Revolution",
+    "dek": "As an uneasy truce took hold in Kiev, Oleg Shynkarenko carried his video camera through the streets. He filed this postcard from a city looking for a new beginning.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-23T14:17:00Z",
+    "published": "Feb 23, 2014 9:17AM EST",
+    "url": "https://www.thedailybeast.com/scenes-of-a-revolution",
+    "image": "/img/articles/daily-beast/scenes-of-a-revolution.jpg",
+    "credit": null,
+    "paragraphs": [
+      "On the morning of Friday of February 21, the people of Kiev woke to an uneasy truce after a horrific day of bloodshed. A protester, holding a can of mace as a souvenir, directed cars after traffic police had vacated the downtown. Pedestrians struggled to climb over the makeshift barricades in the street. Paramilitaries in balaclavas, just one day earlier the tormenters of the Maidan, chatted pleasantly with friends. Meanwhile, down in Independence Square, one could see piles of paving stones, uprooted to throw at the authorities, as well as the Christmas tree—a holdover from the start of the protests before the holidays—with a large banner of Yulia Tymoshenko, the opposition leader who was freed on Saturday as President Viktor Yanukovych fled the city. A man who had helped assemble Molotov cocktails for protesters to lob across the barricades sat reading the Bible; now his \"Molotov bar\" is useless. Used tires littered the square; they had been assembled to use as fuel, to create a ring of fire to surround the protesters. The monument to Kiev's founders, decorated with national flags, was almost black after days of smoke."
+    ],
+    "keywords": [
+      "Ukraine",
+      "Kiev",
+      "Viktor Yanukovych",
+      "Viktor Yushchenko",
+      "Yulia Tymoshenko"
+    ]
+  },
+  {
+    "id": "bloody-revolution",
+    "cardTitle": "Scenes From A Revolution",
+    "headline": "Scenes From Ukraine’s Bloody Revolution",
+    "dek": "Ukraine’s death toll neared 100 on Thursday as snipers and machine-gun-toting soldiers attacked protesters, medics, students, and the 19-year-old son of a policeman.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-21T00:05:00Z",
+    "published": "Feb 20, 2014 7:05PM EST",
+    "url": "https://www.thedailybeast.com/scenes-from-ukraines-bloody-revolution",
+    "image": null,
+    "credit": null,
+    "paragraphs": [
+      "On Thursday, Ukraine’s President Viktor Yanukovych announced a Mourning Day for the country. That same morning, police snipers started shooting unarmed protesters from the roofs of central Kiev. By the time night fell on the capital, they had killed 70 to 100 people in the bloodiest day of protests yet.",
+      "“I am dying,” 21-year-old volunteer medic <a href=\"http://twitter.com/OlesyaZhukovska\">Olesya Zhukovskaya wrote on her twitter feed</a> today. She had been at the Maidan tending to the wounded and a police submachine gunner shot her in the neck. Ukrainian Facebook exploded with “Death Online” reposts, but thankfully Zhukovskaya made it to a hospital and doctors saved her life. At least 70 others were far less lucky. They weren’t paramilitaries from the Maidan’s self-defense forces but just unarmed protesters: 22-year-old Ihor Kostenko was a geography student who wrote articles for Ukrainian Wikipedia about economics and aviation. Two mortal wounds to the head and to the heart. Bohdan Solchanyk was a lecturer in modern and contemporary history at the Ukrainian Catholic University. A mortal wound to the head. And <a href=\"https://webmail.iac.com/owa/redir.aspx?C=_V7YSD2OwUKWh2kQdyURIBpuv4g8AdEInQisiGt1Gfww_nuw4hfE7kOObRL7gETTdR0AfHD7a0A.&URL=https%3a%2f%2fwww.facebook.com%2foksanatysovska%2fposts%2f10201257226063049%3fstream_ref%3d1\">19-year-old Ustyn Holodnyuk</a> was a student. In a photo that went viral, his father, in a shabby policeman’s coat, holds in his hands his son’s blue helmet smeared with blood and punctured with bullet holes. Two hours before, he had talked to his son by phone: “Hey, be safe there! We are going back home.”"
+    ],
+    "keywords": [
+      "Ukraine",
+      "Kiev",
+      "Viktor Yanukovych",
+      "Viktor Yushchenko",
+      "Yulia Tymoshenko"
+    ]
+  },
+  {
+    "id": "kiev-is-burning",
+    "cardTitle": "Kiev Is Burning",
+    "headline": "Ukraine’s Bloody Crackdown Enters Its Third Day",
+    "dek": "The streets burned during the second day of a vicious crackdown on anti-government protesters that has left more than 30 dead—including 18 burned alive—and hundreds wounded. ",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-19T20:50:00Z",
+    "published": "Feb 19, 2014 3:50PM EST",
+    "url": "https://www.thedailybeast.com/ukraines-bloody-crackdown-enters-its-third-day",
+    "image": null,
+    "credit": null,
+    "paragraphs": [
+      "Over the past two days, as street fighting has erupted out of peaceful demonstrations in Kiev’s city center, more than 30 people have been killed and hundreds wounded in the latest bout of violence to engulf Ukraine. The authorities could have called it an anti-terrorist operation, though of course none of those killed—including students and pensioners—was a real terrorist. “I personally closed the eyes of 15 dead yesterday,” said a <a href=\"http://society.lb.ua/accidents/2014/02/19/256081_medikvolonter_ya_vchera_lichno.html\">volunteer medic named Ludmila</a>. Riot police targeted the wounded to finish them off. Ludmila says that she attacked a policeman bludgeoning an elderly woman with a truncheon, but in vain—the woman died.",
+      "All day long, through hours of confrontation, pensioners (who are hardly the far-right radicals that some in the media have <a href=\"http://www.washingtonpost.com/blogs/monkey-cage/wp/2014/02/12/who-are-the-protesters-in-ukraine/\">tried to claim</a>) were busy preparing Molotov cocktails. Ordinary people flocked to the Maidan, burning anything flammable and uprooting hunks of pavement to throw at police."
+    ],
+    "keywords": [
+      "Riot",
+      "President of Ukraine",
+      "Ukraine",
+      "Parliament",
+      "Viktor Yushchenko",
+      "Yulia Tymoshenko"
+    ]
+  },
+  {
+    "id": "battle-for-kiev",
+    "cardTitle": "The Battle for Kiev Begins",
+    "headline": "The Battle for Kiev Begins",
+    "dek": "As bloody clashes between police and protesters kill 25 in Ukraine, both sides are rushing to form paramilitary forces to battle for the country’s future.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-18T20:10:00Z",
+    "published": "Feb 18, 2014 3:10PM EST",
+    "url": "https://www.thedailybeast.com/the-battle-for-kiev-begins",
+    "image": "/img/articles/daily-beast/battle-for-kiev.jpg",
+    "credit": "Brendan Hoffman/Getty",
+    "paragraphs": [
+      "Violence between Ukraine’s authorities and the opposition erupted again on the streets of Kiev today, with at least 25 people killed in the clashes. Police forces armed with machine guns stormed Independence Square, while both sides are maneuvering to consolidate their own paramilitary forces to wage war for the country’s future.",
+      "<a href=\"/content/dailybeast/articles/2014/02/18/ukraine-erupts-in-new-violence.html\">PHOTOS: The Bloody Battle for Ukraine</a>"
+    ],
+    "keywords": [
+      "Russia",
+      "Police brutality",
+      "Ukraine",
+      "Police officer",
+      "Crimea",
+      "Ukrainians"
+    ]
+  },
+  {
+    "id": "yanukovych-dc-cronies",
+    "cardTitle": "Ukraine Dictator's D.C. Cronies",
+    "headline": "Yanukovychs Friends On The Hill",
+    "dek": "As Kiev burns, associates of the Ukrainian president have paid large sums of money to two prominent American lobbying firms.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-10T10:45:00Z",
+    "published": "Feb 10, 2014 5:45AM EST",
+    "url": "https://www.thedailybeast.com/yanukovychs-friends-on-the-hill",
+    "image": "/img/articles/daily-beast/yanukovych-dc-cronies.jpg",
+    "credit": "AFP/Getty",
+    "paragraphs": [
+      "Around 60 Ukrainian protesters from across the United States <a href=\"https://soundcloud.com/hromadske-radio/american-ukrainians-picket-pro\">gathered</a> on February 5th to protest outside the Podesta Group and Mercury/Clark & Weinstock, which are among the largest PR and lobbying firms in America.  They sang the Ukrainian national anthem, chanted “Slava Ukraini” (Glory to Ukraine) and held up placards saying, “Podesta Group Takes Blood Money,” “Return Blood Money,” and ‘Mercury, Stop Supporting The Bloody Regime In Ukraine.”",
+      "The two PR firms have been the subject of an <a href=\"http://www.pravda.com.ua/articles/2014/02/5/7012902/\">extensive investigation</a> by Ukrainian journalist Sergiy Leschenko, who has accused them of acting on behalf of president Viktor Yanukovych and Ukraine’s ruling Party of Regions to advance the government’s interests on the Hill. Leschenko’s reporting echoes a <a href=\"http://www.reuters.com/article/2013/12/20/us-usa-ukraine-lobbying-idUSBRE9BJ1B220131220\">recent investigation</a> by Reuters that found Yanukovych supporters had paid substantial amounts of money to the two firms."
+    ],
+    "keywords": [
+      "President of Ukraine",
+      "Ukraine"
+    ]
+  },
+  {
+    "id": "would-russia-annex-ukraine",
+    "cardTitle": "Would Russia Annex Ukraine?",
+    "headline": "Kremlin Analysts Push For Ukraine Annexation",
+    "dek": "Kremlin experts are using loaded WWII-era language to talk about a solution to the ‘Ukrainian Question’ and to advocate controlling parts of the country.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-02-04T17:48:00Z",
+    "published": "Feb 04, 2014 12:48PM EST",
+    "url": "https://www.thedailybeast.com/kremlin-analysts-push-for-ukraine-annexation",
+    "image": null,
+    "credit": null,
+    "paragraphs": [
+      "As Ukraine’s protests have spiraled into violence over the past month, forcing the prime minister to resign and destabilizing the iron grip of President Viktor Yanukovych, one looming question has hung over the events of the EuroMaidan: What will Putin do?",
+      "Indeed, Russia’s relationship with Yanukovych and its perceived meddling  in the Ukraine have been at the very heart of the protests from the  outset—for it was the president’s decision to snub the EU in favor of  closer ties and a $15 billion loan from Moscow that set off angry  demonstrations last November."
+    ],
+    "keywords": [
+      "Russia",
+      "Eastern Ukraine"
+    ]
+  },
+  {
+    "id": "crucified-activist",
+    "cardTitle": "Ukraine’s Crucified Activist",
+    "headline": "Was A Ukraine Activist Tortured By A Government ‘Death Squad’?",
+    "dek": "Was tortured Auto-Maidan leader Dmytro Bulatov the latest victim of the security services’ rumored torture and death squads?",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "World",
+    "date": "2014-02-01T20:04:00Z",
+    "published": "Feb 01, 2014 3:04PM EST",
+    "url": "https://www.thedailybeast.com/was-a-ukraine-activist-tortured-by-a-government-death-squad",
+    "image": "/img/articles/daily-beast/crucified-activist.jpg",
+    "credit": "AP",
+    "paragraphs": [
+      "On January 30, Ukrainian protest leader Dmytro Bulatov, who had been missing for a week, finally turned up bearing signs of torture—and he was likely kidnapped and brutalized by police, according to the ex-spokesman of the security services, Stanislavv Rechinsky.",
+      "Bulatov belonged to the Auto-Maidan, an unofficial movement of car owners that moves to different locations around the capital to protest. Mostly they picket private houses of officials they say are responsible for civil-rights violations, including those of President Victor Yanukovitch and the Minister of Internal Affairs, Vitaly Zaharchenko. Those in power have tried to eliminate the Auto-Maidan protests with the help of the traffic police and the courts. In one recent example, an Auto-Maidan driver got slapped with a falsified police report that said that the car owner did not stop on policeman’s demand and a judge made a decision to confiscate the driver’s license for six months. According to local media reports, more than 100 licenses were confiscated."
+    ],
+    "keywords": [
+      "Protest",
+      "Viktor Yanukovych",
+      "Viktor Yushchenko",
+      "Yulia Tymoshenko"
+    ]
+  },
+  {
+    "id": "lord-of-the-flies-moment",
+    "cardTitle": "Ukraine’s Lord Of The Flies Moment",
+    "headline": "Ukraine Protesters Turn Stun Guns On Each Other",
+    "dek": "Even as protesters in Kiev battle riot cops and call for the president’s resignation, opposition factions are turning their truncheons on each other.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "Europe",
+    "date": "2014-01-30T18:00:00Z",
+    "published": "Jan 30, 2014 1:00PM EST",
+    "url": "https://www.thedailybeast.com/ukraine-protesters-turn-stun-guns-on-each-other",
+    "image": null,
+    "credit": null,
+    "paragraphs": [
+      "Even as protesters in the Ukraine are battling police on the streets of Kiev, they are <a href=\"http://www.youtube.com/watch?v=ES1O4IWxOfU\">also fighting amongst themselves</a> over occupied buildings, turning their bludgeons and rubber bullets on each other.",
+      "Their confrontations are fueled, in part, by divisive political views—but the danger now is that the infighting will end up weakening the opposition, and inadvertently strengthening President Viktor Yanukovych’s hand."
+    ],
+    "keywords": [
+      "Law",
+      "Protest",
+      "Ukraine",
+      "Viktor Yushchenko",
+      "Member of Parliament"
+    ]
+  },
+  {
+    "id": "bloody-resignation",
+    "cardTitle": "Ukraine’s Bloody Resignation",
+    "headline": "Ukraine’s Prime Minister Tenders Bloody Resignation",
+    "dek": "The country’s prime minister has resigned in an effort to quell the violence on Kiev’s streets, but a power-sharing deal with President Yanukovitch may yet prove elusive.",
+    "authors": [
+      "Oleg Shynkarenko"
+    ],
+    "section": "World",
+    "date": "2014-01-29T10:45:00Z",
+    "published": "Jan 29, 2014 5:45AM EST",
+    "url": "https://www.thedailybeast.com/ukraines-prime-minister-tenders-bloody-resignation",
+    "image": null,
+    "credit": null,
+    "paragraphs": [
+      "The two-month long <a href=\"/content/dailybeast/articles/2014/01/24/deaths-on-ukraine-s-maidan-signal-escalation-of-violence.html\">Ukrainian political crisis</a>, which has embroiled Kiev into a de facto guerilla war between police and protesters, came to a head yesterday when Prime Minister Mykola Azarov and his government <a href=\"/content/dailybeast/cheats/2014/01/28/ukraine-pm-offers-to-quit.html\">resigned</a> and the parliament voted to repeal nine out of 12 anti-protest laws that President Viktor Yanukovitch had pushed through earlier this month in a heavy-handed attempt to quell the country’s unrest.",
+      "The draconian laws were voted in by the Parliament on January 16, prompting a massive backlash the next day, with activists marching along Grushevskogo Street in central Kiev, which leads to the Parliament and government buildings. Armed police moved in to stop the protesters and over the next 10 days, Grushevskogo Street turned into a scene out of a combat movie. Protesters threw molotov cocktails, stones and fireworks at police, who answered with stun grenades, rubber bullets and truncheons. When policement killed three protesters with bullets, the opposition set tires on fire as a barricade to prevent them from levelling their rifles. Meanwhile, large gangs of pro-government thugs roughed up protesters, journalists and even ordinary citizens from Western Ukraine. Few managed to escape safely—at least seven people remain missing and two protesters were reportedly tortured to death by security forces disgused as street thugs. Reports have also surfaced of ‘death squads’ executing kidnapped protesters, and of police arresting scores of activists for trying to protect themselves from attack. The punishment for protesting is 15 years in prison."
+    ],
+    "keywords": [
+      "Prime minister",
+      "Westminster system"
+    ]
   }
 ];
 

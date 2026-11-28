@@ -87,11 +87,11 @@ export default function DailyBeastArticle({id}) {
 
           <div className={styles.continue}>
             <p>
-              This article was originally published in <em>The Daily Beast</em> on{' '}
+              This is an abridged version. The full article was originally published in <em>The Daily Beast</em> on{' '}
               {new Date(a.date).toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'})}.
             </p>
             <a href={a.url} target="_blank" rel="noopener noreferrer" className={styles.continueBtn}>
-              Continue reading at The Daily Beast →
+              Read the full article at The Daily Beast →
             </a>
           </div>
 

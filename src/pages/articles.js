@@ -61,7 +61,7 @@ export default function Articles() {
           <nav className={tabs.tabs} aria-label="Article collections">
             <span className={`${tabs.tab} ${tabs.active}`}>Essays</span>
             <Link to="/articles/daily-beast" className={tabs.tab}>
-              The Daily Beast <span className={tabs.count}>10</span>
+              The Daily Beast <span className={tabs.count}>23</span>
             </Link>
           </nav>
 

@@ -52,7 +52,7 @@ export default function DailyBeastIndex() {
             <div>
               <h1 className={styles.authorName}>Oleg Shynkarenko</h1>
               <p className={styles.authorMeta}>
-                {ARTICLES.length} articles published in <em>The Daily Beast</em>, March–June 2014 ·{' '}
+                {ARTICLES.length} articles published in <em>The Daily Beast</em>, January–June 2014 ·{' '}
                 <a href="https://www.thedailybeast.com/author/oleg-shynkarenko" target="_blank" rel="noopener noreferrer">
                   Author page on thedailybeast.com
                 </a>
