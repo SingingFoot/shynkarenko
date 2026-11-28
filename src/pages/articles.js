@@ -75,6 +75,12 @@ export default function Articles() {
             <Link to="/articles/lb" className={tabs.tab}>
               LB.ua <span className={tabs.count}>74</span>
             </Link>
+            <Link to="/articles/bihus" className={tabs.tab}>
+              Bihus.info <span className={tabs.count}>2</span>
+            </Link>
+            <Link to="/articles/forbes" className={tabs.tab}>
+              Forbes <span className={tabs.count}>1</span>
+            </Link>
           </nav>
 
           <div className={styles.list}>

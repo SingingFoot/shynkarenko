@@ -132,6 +132,8 @@ const config = {
               {to: '/articles/litakcent', label: 'ЛітАкцент'},
               {to: '/articles/pravda', label: 'Українська правда'},
               {to: '/articles/lb', label: 'LB.ua'},
+              {to: '/articles/bihus', label: 'Bihus.info'},
+              {to: '/articles/forbes', label: 'Forbes Ukraine'},
             ],
           },
           {to: '/photos', label: 'Photos', position: 'left'},
