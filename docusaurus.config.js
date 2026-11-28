@@ -130,6 +130,8 @@ const config = {
               {to: '/articles/daily-beast', label: 'The Daily Beast'},
               {to: '/articles/iwpr', label: 'IWPR'},
               {to: '/articles/litakcent', label: 'ЛітАкцент'},
+              {to: '/articles/pravda', label: 'Українська правда'},
+              {to: '/articles/lb', label: 'LB.ua'},
             ],
           },
           {to: '/photos', label: 'Photos', position: 'left'},
