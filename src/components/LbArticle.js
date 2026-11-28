@@ -82,7 +82,6 @@ export default function LbArticle({id}) {
             {isBlog && a.body ? (
               <>
                 {a.lead && <img src={lead} alt="" className={styles.blogPhoto} />}
-                <p className={styles.lead}>{a.teaser}</p>
                 <div className={styles.body} dangerouslySetInnerHTML={{__html: a.body}} />
                 <div className={styles.recoveredNote}>
                   Сторінку оригіналу LB.ua видалив. Текст відновлено з авторського архіву — з листа, надісланого

@@ -13,11 +13,17 @@ function Item({a, wide}) {
     <Link to={`/articles/lb/${a.id}`} className={`${styles.item} ${wide ? styles.itemWide : ''}`}>
       <img src={img} alt="" className={styles.itemImg} loading="lazy" />
       <div>
-        <div className={styles.itemTitle}>{a.title}</div>
+        <div className={styles.itemTitle}>
+          {a.kind === 'blog' && !a.body && (
+            <span className={styles.missingTag} title="LB.ua видалив цей блог; повний текст не збережено, лишився тільки анонс">
+              текст втрачено
+            </span>
+          )}
+          {a.title}
+        </div>
         <div className={styles.itemTeaser}>{a.teaser}</div>
         <span className={styles.itemDate}>
           {a.dateLabel}
-          {a.kind === 'blog' && !a.body && <span className={styles.restoredTag} style={{background: '#9aa'}}>анонс</span>}
         </span>
       </div>
     </Link>

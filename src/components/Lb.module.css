@@ -153,3 +153,19 @@
 }
 .body ul { margin: 0 0 1em 1.2em; }
 .restoredTag { display: inline-block; font-size: 11px; font-weight: 700; color: #fff; background: var(--lb-blue); padding: 0 6px; margin-left: 6px; vertical-align: middle; }
+
+.missingTag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: #c4122f;
+  border: 1px solid #c4122f;
+  border-radius: 2px;
+  padding: 3px 5px;
+  margin-right: 8px;
+  vertical-align: 2px;
+  white-space: nowrap;
+}
