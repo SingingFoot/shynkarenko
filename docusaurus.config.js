@@ -136,6 +136,7 @@ const config = {
               {to: '/articles/forbes', label: 'Forbes Ukraine'},
               {to: '/articles/zn', label: 'Дзеркало тижня'},
               {to: '/articles/helsinki', label: 'Гельсінська спілка'},
+              {to: '/articles/krytyka', label: 'Критика'},
               {to: '/articles/nash', label: 'НАШ'},
             ],
           },

@@ -87,6 +87,9 @@ export default function Articles() {
             <Link to="/articles/helsinki" className={tabs.tab}>
               УГСПЛ <span className={tabs.count}>1</span>
             </Link>
+            <Link to="/articles/krytyka" className={tabs.tab}>
+              Критика <span className={tabs.count}>2</span>
+            </Link>
             <Link to="/articles/nash" className={tabs.tab}>
               НАШ <span className={tabs.count}>4</span>
             </Link>
