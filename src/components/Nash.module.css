@@ -104,3 +104,6 @@
   .issueTitle { font-size: 22px; }
   .thumbs img { height: 64px; }
 }
+
+.titleEn { font-family: 'Oswald', sans-serif; font-size: 22px; margin: -4px 0 6px; color: var(--nash); }
+.issueEn { font-family: 'Oswald', sans-serif; font-size: 17px; margin: -2px 0 4px; color: var(--ifm-color-emphasis-700); }

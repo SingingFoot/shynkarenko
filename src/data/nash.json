@@ -4,22 +4,22 @@
   "issue": "2001-07-09",
   "date": "2001-07-01",
   "title": "Сингулярность",
-  "subtitle": "и другие рассказы: «Умная Маша», «Ксерокопия», «Неисправности»",
-  "rubric": "Текст",
-  "kind": "Проза",
+  "subtitle": "and other stories: «Умная Маша» (Clever Masha), «Ксерокопия» (Photocopy), «Неисправности» (Malfunctions)",
+  "rubric": "Текст (Text)",
+  "kind": "Fiction",
   "pageNums": [
    91,
    92,
    93,
    94
   ],
-  "description": "Четыре коротких абсурдистских рассказа в литературной рубрике журнала.",
+  "description": "Four short absurdist stories in the magazine's literary section.",
   "explain": [
-   "Подборка короткой прозы, которую журнал напечатал на четырёх разворотах рубрики «Текст», сверстав каждый рассказ на фоне цветастых тканей и вырезанных букв.",
-   "«Сингулярность» — история Николая и нищей старушки, которая выманивает у него сначала часы, потом деньги, а потом и жену. «Умная Маша» — цепочка сценок о девочке, которая продаёт прохожим возможность заглянуть в ящик с «взрослым мужчиной внутри». «Ксерокопия» — монолог о Наташе и музыкантах, которые носят на голове тубу. «Неисправности» — семейная хроника, в которой папа с сыном прочищают водопроводную трубу и вытаскивают из неё всё, что угодно, кроме того, что искали."
+   "A selection of short fiction that the magazine printed across four spreads in its «Текст» (Text) section, laying out each story over colourful fabrics and cut-out lettering.",
+   "«Сингулярность» (Singularity) is the story of Nikolai and a beggar woman who coaxes out of him first his watch, then his money, and finally his wife. «Умная Маша» (Clever Masha) is a chain of scenes about a girl who sells passers-by a peek into a box with “a grown man inside”. «Ксерокопия» (Photocopy) is a monologue about Natasha and musicians who carry a tuba on their heads. «Неисправности» (Malfunctions) is a family chronicle in which a father and son clean out a water pipe and pull out of it everything except what they were looking for."
   ],
-  "issueLabel": "№ 7–9, июль–сентябрь 2001",
-  "issueShort": "2001, № 7–9",
+  "issueLabel": "No. 7–9, July–September 2001",
+  "issueShort": "2001, No. 7–9",
   "pdf": "/pdf/nash/Nash_2001-07-09.pdf",
   "pdfPages": 111,
   "pdfMb": 32,
@@ -31,16 +31,17 @@
    "/img/articles/nash/2001-07-09/p093.jpg",
    "/img/articles/nash/2001-07-09/p094.jpg"
   ],
-  "onColor": "#ffffff"
+  "onColor": "#ffffff",
+  "titleEn": "Singularity"
  },
  {
   "id": "panika",
   "issue": "2002-01-02",
   "date": "2002-01-01",
   "title": "Паника",
-  "subtitle": "Алехандро Ходоровски и «паническое» движение",
+  "subtitle": "Alejandro Jodorowsky and the Panic Movement",
   "rubric": null,
-  "kind": "Эссе",
+  "kind": "Essay",
   "pageNums": [
    93,
    94,
@@ -48,13 +49,13 @@
    96,
    97
   ],
-  "description": "Большое эссе о Алехандро Ходоровски, его фильмах и «паническом» движении Аррабаля, Топора и Ходоровски.",
+  "description": "A long essay on Alejandro Jodorowsky, his films, and the Panic Movement of Arrabal, Topor and Jodorowsky.",
   "explain": [
-   "Эссе о «безумном психоделическом гении мирового кинематографа» — от цирковой юности Ходоровски в Чили и учёбы у Марселя Марсо до «Крота», «Святой горы» и «Святой крови».",
-   "Отдельная часть посвящена «паническому» движению, которое Ходоровски основал вместе с Фернандо Аррабалем и Роланом Топором: тут пересказан рассказ Топора «Слишком чистая» и его рецепты против отчаяния. В конце — фильмография режиссёра и постскриптум о его планах начала 2000-х."
+   "An essay on “the mad psychedelic genius of world cinema” — from Jodorowsky's circus youth in Chile and his studies with Marcel Marceau to El Topo, The Holy Mountain and Santa Sangre.",
+   "A separate part is devoted to the Panic Movement, which Jodorowsky founded together with Fernando Arrabal and Roland Topor: it retells Topor's story «Слишком чистая» (Too Clean) and his recipes against despair. It closes with the director's filmography and a postscript about his plans in the early 2000s."
   ],
-  "issueLabel": "№ 1–2, январь–февраль 2002",
-  "issueShort": "2002, № 1–2",
+  "issueLabel": "No. 1–2, January–February 2002",
+  "issueShort": "2002, No. 1–2",
   "pdf": "/pdf/nash/Nash_2002-01-02.pdf",
   "pdfPages": 104,
   "pdfMb": 28,
@@ -67,16 +68,17 @@
    "/img/articles/nash/2002-01-02/p096.jpg",
    "/img/articles/nash/2002-01-02/p097.jpg"
   ],
-  "onColor": "#ffffff"
+  "onColor": "#ffffff",
+  "titleEn": "Panic"
  },
  {
   "id": "joy-division",
   "issue": "2002-07-08",
   "date": "2002-07-01",
   "title": "Любовь разорвёт нас again",
-  "subtitle": "История жизни Яна Кертиса",
-  "rubric": "Имена",
-  "kind": "Статья и рассказ",
+  "subtitle": "The life story of Ian Curtis",
+  "rubric": "Имена (Names)",
+  "kind": "Article and story",
   "pageNums": [
    50,
    51,
@@ -84,13 +86,13 @@
    53,
    54
   ],
-  "description": "Биография Яна Кертиса и Joy Division и рассказ «Контора радости (Манчестер, 1980 год)».",
+  "description": "A biography of Ian Curtis and Joy Division, followed by the story «Контора радости» (Joy Office, Manchester, 1980).",
   "explain": [
-   "Материал к 25-летию первой пластинки Joy Division и выходу фильма Майкла Уинтерботтома «24 Hour Party People»: от детства Яна Кертиса в Манчестере до последних дней группы.",
-   "Статья заканчивается рассказом «Контора радости (Манчестер, 1980 год)» — художественной реконструкцией одного дня Кертиса. Подпись в журнале: «Статья и рассказ — Олег Шинкаренко»."
+   "Written for the 25th anniversary of Joy Division's first record and the release of Michael Winterbottom's film 24 Hour Party People: from Ian Curtis's childhood in Manchester to the band's last days.",
+   "The article ends with the story «Контора радости (Манчестер, 1980 год)» (Joy Office, Manchester, 1980) — a fictional reconstruction of one day in Curtis's life. The credit in the magazine reads: “Article and story — Oleg Shynkarenko”."
   ],
-  "issueLabel": "№ 7–8, июль–август 2002",
-  "issueShort": "2002, № 7–8",
+  "issueLabel": "No. 7–8, July–August 2002",
+  "issueShort": "2002, No. 7–8",
   "pdf": "/pdf/nash/Nash_2002-07-08.pdf",
   "pdfPages": 113,
   "pdfMb": 30,
@@ -103,16 +105,17 @@
    "/img/articles/nash/2002-07-08/p053.jpg",
    "/img/articles/nash/2002-07-08/p054.jpg"
   ],
-  "onColor": "#ffffff"
+  "onColor": "#ffffff",
+  "titleEn": "Love Will Tear Us Again"
  },
  {
   "id": "sonic-youth",
   "issue": "2003-06",
   "date": "2003-06-01",
   "title": "Sonic Youth. Жужжащая юность",
-  "subtitle": "От «никакой волны» до «Murray Street»",
-  "rubric": "Архив",
-  "kind": "Статья",
+  "subtitle": "From No Wave to Murray Street",
+  "rubric": "Архив (Archive)",
+  "kind": "Article",
   "pageNums": [
    20,
    21,
@@ -122,13 +125,13 @@
    25,
    26
   ],
-  "description": "Подробная история Sonic Youth — от нью-йоркского No Wave и концептуализма до альбома «Murray Street».",
+  "description": "A detailed history of Sonic Youth — from New York No Wave and conceptualism to the album Murray Street.",
   "explain": [
-   "Большая статья о Sonic Youth на семи полосах: как группа выросла из нью-йоркского No Wave («никакой волны») и концептуального искусства, как помогла продать гранж мейджор-лейблам и как потом ушла в экспериментальные серии SYR.",
-   "Разделы статьи — «Никакая волна», «Как продать гранж?» и «В разные стороны»; разбор альбомов доведён до «NYC Ghosts & Flowers» и «Murray Street» (2002)."
+   "A seven-page feature on Sonic Youth: how the band grew out of New York No Wave and conceptual art, how it helped sell grunge to the major labels, and how it then moved into the experimental SYR series.",
+   "The article's sections are «Никакая волна» (No Wave), «Как продать гранж?» (How to Sell Grunge?) and «В разные стороны» (In Different Directions); the review of the albums runs up to NYC Ghosts & Flowers and Murray Street (2002)."
   ],
-  "issueLabel": "№ 6, июнь 2003",
-  "issueShort": "2003, № 6",
+  "issueLabel": "No. 6, June 2003",
+  "issueShort": "2003, No. 6",
   "pdf": "/pdf/nash/Nash_2003-06.pdf",
   "pdfPages": 114,
   "pdfMb": 35,
@@ -143,6 +146,7 @@
    "/img/articles/nash/2003-06/p025.jpg",
    "/img/articles/nash/2003-06/p026.jpg"
   ],
-  "onColor": "#1b1b1b"
+  "onColor": "#1b1b1b",
+  "titleEn": "Sonic Youth. Buzzing Youth"
  }
 ]

@@ -34,10 +34,10 @@ export function PdfButtons({a, compact}) {
   return (
     <div className={`${styles.buttons} ${compact ? styles.buttonsCompact : ''}`}>
       <a href={pdf} download={file} className={styles.btnPrimary} style={{background: a.color, color: a.onColor}}>
-        ↓ Скачать номер (PDF, {a.pdfMb} МБ)
+        ↓ Download the issue (PDF, {a.pdfMb} MB)
       </a>
       <a href={`${pdf}#page=${a.pageNums[0]}`} target="_blank" rel="noopener noreferrer" className={styles.btnGhost}>
-        Открыть PDF на с. {a.pageNums[0]}
+        Open the PDF at p. {a.pageNums[0]}
       </a>
     </div>
   );
@@ -47,8 +47,8 @@ function Page({src, n, total, title}) {
   const url = useBaseUrl(src);
   return (
     <figure className={styles.page}>
-      <a href={url} target="_blank" rel="noopener noreferrer" title="Открыть в полном размере">
-        <img src={url} alt={`«${title}», страница ${n} из ${total}`} loading="lazy" />
+      <a href={url} target="_blank" rel="noopener noreferrer" title="Open full size">
+        <img src={url} alt={`«${title}», page ${n} of ${total}`} loading="lazy" />
       </a>
       <figcaption>
         {n} / {total}
@@ -65,13 +65,13 @@ export default function NashArticle({id}) {
   const og = useBaseUrl(a.images[0]);
   const newer = ARTICLES[idx + 1];
   const older = ARTICLES[idx - 1];
-  const pagesLabel = `с. ${a.pageNums[0]}–${a.pageNums[a.pageNums.length - 1]}`;
+  const pagesLabel = `pp. ${a.pageNums[0]}–${a.pageNums[a.pageNums.length - 1]}`;
   return (
-    <Layout title={`${a.title} — журнал «НАШ»`} description={a.description}>
+    <Layout title={`${a.titleEn} — НАШ magazine`} description={a.description}>
       <NashFonts />
       <Head>
-        <html lang="ru" />
-        <meta property="og:title" content={`${a.title} — журнал «НАШ», ${a.issueShort}`} />
+        <html lang="en" />
+        <meta property="og:title" content={`${a.titleEn} (${a.title}) — НАШ magazine, ${a.issueShort}`} />
         <meta property="og:description" content={a.description} />
         <meta property="og:type" content="article" />
         <meta property="og:image" content={og} />
@@ -86,12 +86,13 @@ export default function NashArticle({id}) {
             </div>
             <div className={styles.kicker}>
               {a.kind}
-              {a.rubric && <> · рубрика «{a.rubric}»</>}
+              {a.rubric && <> · section {a.rubric}</>}
             </div>
-            <h1 className={styles.title}>{a.title}</h1>
+            <h1 className={styles.title} lang="ru">{a.title}</h1>
+            <p className={styles.titleEn}>{a.titleEn}</p>
             {a.subtitle && <p className={styles.subtitle}>{a.subtitle}</p>}
             <div className={styles.meta}>
-              <strong>Олег Шинкаренко</strong> · журнал «НАШ», {a.issueLabel} · {pagesLabel}
+              <strong>Oleh Shynkarenko</strong> · НАШ magazine, {a.issueLabel} · {pagesLabel}
             </div>
           </div>
         </header>
@@ -103,13 +104,13 @@ export default function NashArticle({id}) {
             ))}
             <PdfButtons a={a} />
             <p className={styles.note}>
-              Ниже — сканы страниц публикации в том порядке, в каком они шли в журнале. Нажмите на страницу, чтобы
-              открыть её в полном размере. Полный номер ({a.pdfPages} страниц) — в PDF.
+              Below are scans of the publication's pages in the order they appeared in the magazine. Click a page to
+              open it full size. The complete issue ({a.pdfPages} pages) is in the PDF.
             </p>
           </div>
-          <a href={useBaseUrl(a.pdf)} download className={styles.coverLink} title="Скачать номер целиком">
-            <img src={cover} alt={`Обложка журнала «НАШ», ${a.issueLabel}`} />
-            <span>Обложка номера</span>
+          <a href={useBaseUrl(a.pdf)} download className={styles.coverLink} title="Download the whole issue">
+            <img src={cover} alt={`Cover of НАШ magazine, ${a.issueLabel}`} />
+            <span>Issue cover</span>
           </a>
         </section>
 
@@ -126,14 +127,14 @@ export default function NashArticle({id}) {
         <nav className={styles.pager}>
           {older ? (
             <Link to={`/articles/nash/${older.id}`}>
-              <small>← Раньше · {older.issueShort}</small>
-              {older.title}
+              <small>← Earlier · {older.issueShort}</small>
+              {older.titleEn}
             </Link>
           ) : <span />}
           {newer ? (
             <Link to={`/articles/nash/${newer.id}`} className={styles.pagerRight}>
-              <small>Позже · {newer.issueShort} →</small>
-              {newer.title}
+              <small>Later · {newer.issueShort} →</small>
+              {newer.titleEn}
             </Link>
           ) : <span />}
         </nav>
