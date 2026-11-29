@@ -134,6 +134,7 @@ const config = {
               {to: '/articles/lb', label: 'LB.ua'},
               {to: '/articles/bihus', label: 'Bihus.info'},
               {to: '/articles/forbes', label: 'Forbes Ukraine'},
+              {to: '/articles/nash', label: 'НАШ'},
             ],
           },
           {to: '/photos', label: 'Photos', position: 'left'},

@@ -81,6 +81,9 @@ export default function Articles() {
             <Link to="/articles/forbes" className={tabs.tab}>
               Forbes <span className={tabs.count}>1</span>
             </Link>
+            <Link to="/articles/nash" className={tabs.tab}>
+              НАШ <span className={tabs.count}>4</span>
+            </Link>
           </nav>
 
           <div className={styles.list}>
