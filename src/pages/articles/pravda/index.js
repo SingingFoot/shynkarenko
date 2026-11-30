@@ -10,7 +10,11 @@ import styles from '@site/src/components/Pravda.module.css';
 function Row({a, ru}) {
   return (
     <Link to={`/articles/pravda/${a.id}`} className={styles.row}>
-      <img src={a.lead} alt="" className={styles.rowImg} loading="lazy" referrerPolicy="no-referrer" />
+      {a.lead ? (
+        <img src={a.lead} alt="" className={styles.rowImg} loading="lazy" referrerPolicy="no-referrer" />
+      ) : (
+        <span className={styles.rowImg} style={{display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#622154', color: '#fff', fontWeight: 700, fontSize: 28}}>УП</span>
+      )}
       <div>
         <div className={styles.rowKicker}>{a.section}</div>
         <div className={styles.rowTitle}>{ru ? a.titleRu : a.title}</div>
@@ -26,13 +30,13 @@ export default function PravdaIndex() {
   return (
     <Layout
       title="Українська правда — статті Олега Шинкаренка"
-      description="Статті Олега Шинкаренка в «Українській правді» та «Українській правді. Життя», 2017–2019.">
+      description="Статті Олега Шинкаренка в «Українській правді» та «Українській правді. Життя», 2010–2019.">
       <PravdaFonts />
       <Head>
         <html lang="uk" />
       </Head>
       <main className={styles.page}>
-        <LifeMasthead note="Архів автора · 2017–2019" />
+        <LifeMasthead note="Архів автора · 2010–2019" />
         <div className={styles.listWrap}>
           <nav className={styles.crumbs} style={{textAlign: 'left'}}>
             <Link to="/articles">Articles</Link> / Українська правда
@@ -41,7 +45,7 @@ export default function PravdaIndex() {
             <img src={avatar} alt="Олег Шинкаренко" />
             <div>
               <h1>Олег Шинкаренко</h1>
-              <p>журналіст, письменник, для УП · {ARTICLES.length} статей, 2017–2019</p>
+              <p>журналіст, письменник, для УП · {ARTICLES.length} статей, 2010–2019</p>
             </div>
           </div>
 

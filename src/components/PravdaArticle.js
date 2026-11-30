@@ -55,7 +55,7 @@ export default function PravdaArticle({id}) {
         <meta property="og:type" content="article" />
         <meta property="og:image" content={a.lead} />
         <meta property="article:published_time" content={a.date} />
-        <link rel="canonical" href={a.url} />
+        {a.url && <link rel="canonical" href={a.url} />}
       </Head>
 
       <main className={styles.page}>
@@ -77,9 +77,11 @@ export default function PravdaArticle({id}) {
             </div>
           </div>
 
-          <figure className={styles.lead}>
-            <img src={a.lead} alt={a.title} referrerPolicy="no-referrer" />
-          </figure>
+          {a.lead && (
+            <figure className={styles.lead}>
+              <img src={a.lead} alt={a.title} referrerPolicy="no-referrer" />
+            </figure>
+          )}
 
           <div className={styles.body} dangerouslySetInnerHTML={{__html: a.body}} />
 
@@ -88,9 +90,21 @@ export default function PravdaArticle({id}) {
               Вперше опубліковано в «Українській правді. Життя» {a.dateLabel.replace(/,.*$/, '')}, рубрика «{a.section}».
               {a.titleRu && <> Російська версія виходила на pravda.com.ua під назвою «{a.titleRu}».</>}
             </p>
-            <a href={a.url} target="_blank" rel="noopener noreferrer" className={styles.originBtn}>
-              Оригінал на life.pravda.com.ua →
-            </a>
+            {a.archive && (
+              <p>
+                Ранній текст автора: сторінки «Української правди. Життя» 2010–2012 років збереглися не всі, тож текст
+                відновлено з авторського архіву{a.lj ? ' (блог у LiveJournal)' : ' (передрук на порталі «Буквоїд»)'}.
+              </p>
+            )}
+            {a.url ? (
+              <a href={a.url} target="_blank" rel="noopener noreferrer" className={styles.originBtn}>
+                Оригінал на life.pravda.com.ua →
+              </a>
+            ) : a.lj ? (
+              <a href={a.lj} target="_blank" rel="noopener noreferrer" className={styles.originBtn}>
+                Запис у блозі автора →
+              </a>
+            ) : null}
           </div>
 
           <nav className={styles.pager}>

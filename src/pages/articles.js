@@ -70,7 +70,7 @@ export default function Articles() {
               ЛітАкцент <span className={tabs.count}>37</span>
             </Link>
             <Link to="/articles/pravda" className={tabs.tab}>
-              Українська правда <span className={tabs.count}>10</span>
+              Українська правда <span className={tabs.count}>16</span>
             </Link>
             <Link to="/articles/lb" className={tabs.tab}>
               LB.ua <span className={tabs.count}>74</span>
@@ -89,6 +89,30 @@ export default function Articles() {
             </Link>
             <Link to="/articles/krytyka" className={tabs.tab}>
               Критика <span className={tabs.count}>2</span>
+            </Link>
+            <Link to="/articles/bukvoid" className={tabs.tab}>
+              Буквоїд <span className={tabs.count}>8</span>
+            </Link>
+            <Link to="/articles/telekritika" className={tabs.tab}>
+              Телекритика <span className={tabs.count}>11</span>
+            </Link>
+            <Link to="/articles/istablishment" className={tabs.tab}>
+              Істеблішмент <span className={tabs.count}>20</span>
+            </Link>
+            <Link to="/articles/afisha" className={tabs.tab}>
+              Афіша <span className={tabs.count}>15</span>
+            </Link>
+            <Link to="/articles/gazeta-24" className={tabs.tab}>
+              «24» <span className={tabs.count}>14</span>
+            </Link>
+            <Link to="/articles/delo" className={tabs.tab}>
+              Дело <span className={tabs.count}>11</span>
+            </Link>
+            <Link to="/articles/vechirni-visti" className={tabs.tab}>
+              Вечерние вести <span className={tabs.count}>2</span>
+            </Link>
+            <Link to="/articles/inshi-vydannia" className={tabs.tab}>
+              Інші <span className={tabs.count}>8</span>
             </Link>
             <Link to="/articles/nash" className={tabs.tab}>
               НАШ <span className={tabs.count}>4</span>
