@@ -3,6 +3,8 @@ import Layout from '@theme/Layout';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from '../page.module.css';
 
+const PDF = '/pdf/kaharlyk-oleh-shynkarenko.pdf';
+
 export default function Kaharlyk() {
   return (
     <Layout title="Kaharlyk" description="Novel by Oleh Shynkarenko">
@@ -42,6 +44,29 @@ export default function Kaharlyk() {
             <p>
               The novel resists easy conclusions. Its structure is undeniably uneven — even the author acknowledges its looseness — but that looseness is inseparable from its subject. Kaharlyk is not about the end of the world so much as the end of coherence. It asks what happens when history, identity and language no longer align — and whether human beings can continue to live, think and narrate under those conditions. The answer, unsettlingly, is yes. But only by turning reality itself into something provisional, assembled from fragments, like the novel we are reading.
             </p>
+
+            <div className={styles.downloadCard}>
+              <div className={styles.downloadIcon} aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+                  <path d="M14 3v5h5" />
+                  <path d="M12 11v6" />
+                  <path d="M9.5 14.5 12 17l2.5-2.5" />
+                </svg>
+              </div>
+              <div className={styles.downloadText}>
+                <strong>Read the novel for free</strong>
+                <span>PDF · 265 pages · 16 MB · illustrated edition · in Ukrainian</span>
+              </div>
+              <a
+                className={styles.downloadButton}
+                href={useBaseUrl(PDF)}
+                download="Kaharlyk - Oleh Shynkarenko.pdf"
+                target="_blank"
+                rel="noopener">
+                Download PDF ↓
+              </a>
+            </div>
           </div>
         </div>
       </main>
