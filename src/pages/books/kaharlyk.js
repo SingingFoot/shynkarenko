@@ -56,7 +56,7 @@ export default function Kaharlyk() {
               </div>
               <div className={styles.downloadText}>
                 <strong>Read the novel for free</strong>
-                <span>PDF · 265 pages · 16 MB · illustrated edition · in Ukrainian</span>
+                <span>PDF · 267 pages · 17 MB · illustrated edition · in Ukrainian</span>
               </div>
               <a
                 className={styles.downloadButton}
